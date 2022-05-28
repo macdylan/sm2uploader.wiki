@@ -1,6 +1,37 @@
-Welcome to the sm2uploader!
+# Tips
+以下是一些方便你更快速地使用 sm2uploader 来发送文件到设备的技巧，以供参考，你可以在此基础上将 sm2uploader 整合到你更喜欢的软件中。
 
-在 macOS 中，如果你希望更简便的使用 sm2uploader 来发送文件到打印机，可以使用 Automator 来快速执行：
+![upload](https://user-images.githubusercontent.com/331506/170844148-bde3cfc7-bdd8-4ce4-9f2f-5aac602ceadc.png)
+
+
+***
+
+## for Windows
+
+![windows_sendto](https://user-images.githubusercontent.com/331506/170843728-cce0ade9-aada-4d29-aefa-5ad35226404b.jpg)
+
+将 [exe程序](https://github.com/macdylan/sm2uploader/releases/tag/go1.1) 下载到某个文件夹中，此处以目录 `d:\sm2uploader` 举例说：
+
+1. 打开记事本输入以下程序，注意修改其中文件路径，且路径中尽量不包含空格等字符：
+```bat
+@COLOR 0A
+@d:\sm2uploader\sm2uploader-win64.exe %*
+@PAUSE
+```
+2. 保存，在保存对话框的地址栏中输入 `shell:sendto` 回车跳转到 SendTo 目录
+3. 选择保存文件类型为`所有文件(All Files)`，文件名为 `Send to Snapmaker 2 via Wifi.bat`
+4. 点击保存，关闭记事本
+5. 选择任意你希望发送的文件，在右键 `发送到(Send to)` 菜单中选择 `Send to Snapmaker 2 via Wifi`
+6. 在弹出的命令行窗口中查看上传进度，完成后按任意键关闭窗口。
+
+
+***
+
+## for macOS
+
+![macos](https://user-images.githubusercontent.com/331506/170843706-fdbf3310-0cb8-435a-a8e4-f9116160bb42.png)
+
+使用 Automator 来快速执行：
 
 1. 在 Automator 新建 Quick Action
 2. 从 Library 中拖动 Run AppleScript 到 workflow 中
