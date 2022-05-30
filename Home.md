@@ -3,6 +3,7 @@
 
 ![upload](https://user-images.githubusercontent.com/331506/170844148-bde3cfc7-bdd8-4ce4-9f2f-5aac602ceadc.png)
 
+> 是的，你可以上传任意类型的文件到打印机上，比如升级固件包。但是请注意，安装不同的打印头，屏幕中可看到的文件类型也不同，通常3dp只能看到gcode文件，而激光头则可以看到nc格式的文件。如果拆下打印头再开机，则可以看到所有文件。
 
 ***
 
