@@ -1,9 +1,9 @@
 # Tips
-以下是一些方便你更快速地使用 sm2uploader 来发送文件到设备的技巧，以供参考，你可以在此基础上将 sm2uploader 整合到你更喜欢的软件中。
+sm2uploader 是一款终端命令行软件，但是在视窗操作系统下也可以通过一点简单的集成，通过鼠标快速完成操作。以下是一些方便你更快速地使用 sm2uploader 来发送文件到设备的技巧，以供参考，你可以在此基础上将 sm2uploader 整合到你更喜欢的软件中。
 
 ![upload](https://user-images.githubusercontent.com/331506/170844148-bde3cfc7-bdd8-4ce4-9f2f-5aac602ceadc.png)
 
-> 是的，你可以上传任意类型的文件到打印机上，比如升级固件包。但是请注意，安装不同的打印头，屏幕中可看到的文件类型也不同，通常3dp只能看到gcode文件，而激光头则可以看到nc格式的文件。如果拆下打印头再开机，则可以看到所有文件。
+> 是的，你可以上传任意类型的文件到打印机上，比如 [升级固件包](https://forum.snapmaker.com/t/snapmaker-2-0-firmware-updates-and-downloads/5443)。但是请注意，安装不同的打印头，屏幕中可看到的文件类型也不同，通常3dp只能看到gcode文件，而激光头则可以看到nc格式的文件。如果拆下执行头再开机，则可以看到所有文件。
 
 ***
 
